@@ -18,3 +18,5 @@ export const task271Step8 = { module: 'orders', step: 8 }
 export const task271Step9 = { module: 'orders', step: 9 }
 // #271 Разработка frontend: автокомплит клиента в форме заказа
 export const task271Step10 = { module: 'orders', step: 10 }
+// #271 Разработка frontend: автокомплит клиента в форме заказа
+export const task271Step11 = { module: 'orders', step: 11 }

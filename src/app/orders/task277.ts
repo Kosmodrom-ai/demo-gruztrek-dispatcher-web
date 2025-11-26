@@ -8,3 +8,5 @@ export const task277Step3 = { module: 'orders', step: 3 }
 export const task277Step4 = { module: 'orders', step: 4 }
 // #277 Разработка backend: журнал действий для клиентов
 export const task277Step5 = { module: 'orders', step: 5 }
+// #277 Разработка backend: журнал действий для клиентов
+export const task277Step6 = { module: 'orders', step: 6 }

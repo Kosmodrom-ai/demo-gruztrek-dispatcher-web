@@ -36,3 +36,5 @@ export const task269Step17 = { module: 'orders', step: 17 }
 export const task269Step18 = { module: 'orders', step: 18 }
 // #269 Разработка frontend: страница списка клиентов
 export const task269Step19 = { module: 'orders', step: 19 }
+// #269 Разработка frontend: страница списка клиентов
+export const task269Step20 = { module: 'orders', step: 20 }

@@ -1,0 +1,2 @@
+// #422 Фронтенд: экран создания и редактирования рейса
+export const task422Step1 = { module: 'trips', step: 1 }

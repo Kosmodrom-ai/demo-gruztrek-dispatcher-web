@@ -1,2 +1,4 @@
 // #421 Фронтенд: экран списка рейсов
 export const task421Step1 = { module: 'trips', step: 1 }
+// #421 Фронтенд: экран списка рейсов
+export const task421Step2 = { module: 'trips', step: 2 }

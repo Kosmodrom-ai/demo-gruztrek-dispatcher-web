@@ -22,3 +22,5 @@ export const task422Step10 = { module: 'trips', step: 10 }
 export const task422Step11 = { module: 'trips', step: 11 }
 // #422 Фронтенд: экран создания и редактирования рейса
 export const task422Step12 = { module: 'trips', step: 12 }
+// #422 Фронтенд: экран создания и редактирования рейса
+export const task422Step13 = { module: 'trips', step: 13 }

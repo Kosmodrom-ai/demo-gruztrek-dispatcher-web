@@ -10,3 +10,5 @@ export const task645Step4 = { module: 'fleet', step: 4 }
 export const task645Step5 = { module: 'fleet', step: 5 }
 // #645 Разработка API для проверки доступности машины и водителя
 export const task645Step6 = { module: 'fleet', step: 6 }
+// #645 Разработка API для проверки доступности машины и водителя
+export const task645Step7 = { module: 'fleet', step: 7 }

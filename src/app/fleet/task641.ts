@@ -1,0 +1,2 @@
+// #641 Разработка frontend для списков машин и прицепов
+export const task641Step1 = { module: 'fleet', step: 1 }

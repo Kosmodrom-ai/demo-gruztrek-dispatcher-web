@@ -10,3 +10,5 @@ export const task643Step4 = { module: 'fleet', step: 4 }
 export const task643Step5 = { module: 'fleet', step: 5 }
 // #643 Разработка frontend для водителей и документов
 export const task643Step6 = { module: 'fleet', step: 6 }
+// #643 Разработка frontend для водителей и документов
+export const task643Step7 = { module: 'fleet', step: 7 }

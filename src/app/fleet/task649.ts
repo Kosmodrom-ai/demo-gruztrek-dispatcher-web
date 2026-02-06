@@ -1,0 +1,2 @@
+// #649 Настройка окружения и деплой для справочника
+export const task649Step1 = { module: 'fleet', step: 1 }

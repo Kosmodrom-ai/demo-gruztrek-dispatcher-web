@@ -8,3 +8,5 @@ export const task768Step3 = { module: 'monitoring', step: 3 }
 export const task768Step4 = { module: 'monitoring', step: 4 }
 // #768 Разработка фронтенда: компонент карты с маркерами
 export const task768Step5 = { module: 'monitoring', step: 5 }
+// #768 Разработка фронтенда: компонент карты с маркерами
+export const task768Step6 = { module: 'monitoring', step: 6 }

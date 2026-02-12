@@ -2,3 +2,5 @@
 export const task844Step1 = { module: 'trips', step: 1 }
 // #844 В списке заказов отображаются заказы с датой доставки позже даты рейса
 export const task844Step2 = { module: 'trips', step: 2 }
+// #844 В списке заказов отображаются заказы с датой доставки позже даты рейса
+export const task844Step3 = { module: 'trips', step: 3 }

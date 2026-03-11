@@ -1,2 +1,4 @@
 // #993 Настройка CI/CD для модуля тарифов
 export const task993Step1 = { module: 'billing', step: 1 }
+// #993 Настройка CI/CD для модуля тарифов
+export const task993Step2 = { module: 'billing', step: 2 }

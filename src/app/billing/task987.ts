@@ -1,0 +1,2 @@
+// #987 Интеграция расчёта стоимости в модуль заказов
+export const task987Step1 = { module: 'billing', step: 1 }

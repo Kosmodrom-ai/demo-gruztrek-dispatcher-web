@@ -1,2 +1,4 @@
 // #1135 Разработка frontend: форма создания и редактирования шаблона
 export const task1135Step1 = { module: 'orders', step: 1 }
+// #1135 Разработка frontend: форма создания и редактирования шаблона
+export const task1135Step2 = { module: 'orders', step: 2 }

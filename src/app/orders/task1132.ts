@@ -14,3 +14,5 @@ export const task1132Step6 = { module: 'orders', step: 6 }
 export const task1132Step7 = { module: 'orders', step: 7 }
 // #1132 Разработка бэкенда: API для управления шаблонами заказов
 export const task1132Step8 = { module: 'orders', step: 8 }
+// #1132 Разработка бэкенда: API для управления шаблонами заказов
+export const task1132Step9 = { module: 'orders', step: 9 }

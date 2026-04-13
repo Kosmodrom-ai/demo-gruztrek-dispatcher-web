@@ -10,3 +10,5 @@ export const task1133Step4 = { module: 'orders', step: 4 }
 export const task1133Step5 = { module: 'orders', step: 5 }
 // #1133 Разработка бэкенда: массовое создание заказов из шаблона
 export const task1133Step6 = { module: 'orders', step: 6 }
+// #1133 Разработка бэкенда: массовое создание заказов из шаблона
+export const task1133Step7 = { module: 'orders', step: 7 }

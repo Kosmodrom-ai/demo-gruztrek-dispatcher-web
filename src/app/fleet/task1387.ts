@@ -1,0 +1,2 @@
+// #1387 Разработка предупреждений о документах при назначении на рейс (frontend)
+export const task1387Step1 = { module: 'fleet', step: 1 }

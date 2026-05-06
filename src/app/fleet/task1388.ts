@@ -8,3 +8,5 @@ export const task1388Step3 = { module: 'fleet', step: 3 }
 export const task1388Step4 = { module: 'fleet', step: 4 }
 // #1388 Настройка окружения и деплой для тестирования
 export const task1388Step5 = { module: 'fleet', step: 5 }
+// #1388 Настройка окружения и деплой для тестирования
+export const task1388Step6 = { module: 'fleet', step: 6 }

@@ -16,3 +16,5 @@ export const task1387Step7 = { module: 'fleet', step: 7 }
 export const task1387Step8 = { module: 'fleet', step: 8 }
 // #1387 Разработка предупреждений о документах при назначении на рейс (frontend)
 export const task1387Step9 = { module: 'fleet', step: 9 }
+// #1387 Разработка предупреждений о документах при назначении на рейс (frontend)
+export const task1387Step10 = { module: 'fleet', step: 10 }

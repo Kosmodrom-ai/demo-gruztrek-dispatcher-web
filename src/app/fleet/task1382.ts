@@ -6,3 +6,5 @@ export const task1382Step2 = { module: 'fleet', step: 2 }
 export const task1382Step3 = { module: 'fleet', step: 3 }
 // #1382 Разработка сервиса контроля сроков и уведомлений (backend)
 export const task1382Step4 = { module: 'fleet', step: 4 }
+// #1382 Разработка сервиса контроля сроков и уведомлений (backend)
+export const task1382Step5 = { module: 'fleet', step: 5 }

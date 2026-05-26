@@ -8,3 +8,5 @@ export const task1261Step3 = { module: 'trips', step: 3 }
 export const task1261Step4 = { module: 'trips', step: 4 }
 // #1261 Разработка фронтенда: drag-and-drop перенос и фильтры
 export const task1261Step5 = { module: 'trips', step: 5 }
+// #1261 Разработка фронтенда: drag-and-drop перенос и фильтры
+export const task1261Step6 = { module: 'trips', step: 6 }

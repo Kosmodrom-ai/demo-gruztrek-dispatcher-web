@@ -16,3 +16,5 @@ export const task1384Step7 = { module: 'fleet', step: 7 }
 export const task1384Step8 = { module: 'fleet', step: 8 }
 // #1384 Разработка проверки документов при назначении на рейс (backend)
 export const task1384Step9 = { module: 'fleet', step: 9 }
+// #1384 Разработка проверки документов при назначении на рейс (backend)
+export const task1384Step10 = { module: 'fleet', step: 10 }

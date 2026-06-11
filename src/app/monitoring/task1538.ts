@@ -10,3 +10,5 @@ export const task1538Step4 = { module: 'monitoring', step: 4 }
 export const task1538Step5 = { module: 'monitoring', step: 5 }
 // #1538 Настройка окружения и деплой
 export const task1538Step6 = { module: 'monitoring', step: 6 }
+// #1538 Настройка окружения и деплой
+export const task1538Step7 = { module: 'monitoring', step: 7 }

@@ -6,3 +6,5 @@ export const task1531Step2 = { module: 'monitoring', step: 2 }
 export const task1531Step3 = { module: 'monitoring', step: 3 }
 // #1531 Верстка и базовая интеграция карты
 export const task1531Step4 = { module: 'monitoring', step: 4 }
+// #1531 Верстка и базовая интеграция карты
+export const task1531Step5 = { module: 'monitoring', step: 5 }

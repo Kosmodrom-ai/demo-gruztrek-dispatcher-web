@@ -32,3 +32,5 @@ export const task1388Step15 = { module: 'fleet', step: 15 }
 export const task1388Step16 = { module: 'fleet', step: 16 }
 // #1388 Настройка окружения и деплой для тестирования
 export const task1388Step17 = { module: 'fleet', step: 17 }
+// #1388 Настройка окружения и деплой для тестирования
+export const task1388Step18 = { module: 'fleet', step: 18 }

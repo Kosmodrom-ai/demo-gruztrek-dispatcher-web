@@ -4,3 +4,5 @@ export const task1746Step1 = { module: 'billing', step: 1 }
 export const task1746Step2 = { module: 'billing', step: 2 }
 // #1746 Разработка frontend карточки счёта
 export const task1746Step3 = { module: 'billing', step: 3 }
+// #1746 Разработка frontend карточки счёта
+export const task1746Step4 = { module: 'billing', step: 4 }

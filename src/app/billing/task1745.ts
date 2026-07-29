@@ -1,2 +1,4 @@
 // #1745 Разработка frontend списка счетов
 export const task1745Step1 = { module: 'billing', step: 1 }
+// #1745 Разработка frontend списка счетов
+export const task1745Step2 = { module: 'billing', step: 2 }

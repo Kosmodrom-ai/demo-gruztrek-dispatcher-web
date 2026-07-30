@@ -10,3 +10,5 @@ export const task1746Step4 = { module: 'billing', step: 4 }
 export const task1746Step5 = { module: 'billing', step: 5 }
 // #1746 Разработка frontend карточки счёта
 export const task1746Step6 = { module: 'billing', step: 6 }
+// #1746 Разработка frontend карточки счёта
+export const task1746Step7 = { module: 'billing', step: 7 }

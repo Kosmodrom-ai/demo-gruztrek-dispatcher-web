@@ -6,3 +6,5 @@ export const task1893Step2 = { module: 'orders', step: 2 }
 export const task1893Step3 = { module: 'orders', step: 3 }
 // #1893 Разработка серверной части для палитры команд
 export const task1893Step4 = { module: 'orders', step: 4 }
+// #1893 Разработка серверной части для палитры команд
+export const task1893Step5 = { module: 'orders', step: 5 }

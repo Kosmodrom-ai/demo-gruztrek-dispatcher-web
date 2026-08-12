@@ -10,3 +10,5 @@ export const task1887Step4 = { module: 'orders', step: 4 }
 export const task1887Step5 = { module: 'orders', step: 5 }
 // #1887 Разработка фронтенда: палитра команд
 export const task1887Step6 = { module: 'orders', step: 6 }
+// #1887 Разработка фронтенда: палитра команд
+export const task1887Step7 = { module: 'orders', step: 7 }

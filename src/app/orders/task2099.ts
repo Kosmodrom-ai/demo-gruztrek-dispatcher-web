@@ -6,3 +6,5 @@ export const task2099Step2 = { module: 'orders', step: 2 }
 export const task2099Step3 = { module: 'orders', step: 3 }
 // #2099 Разработка фронтенда для отображения журнала и фильтров
 export const task2099Step4 = { module: 'orders', step: 4 }
+// #2099 Разработка фронтенда для отображения журнала и фильтров
+export const task2099Step5 = { module: 'orders', step: 5 }

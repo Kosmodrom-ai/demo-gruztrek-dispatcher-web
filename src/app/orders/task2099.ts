@@ -38,3 +38,5 @@ export const task2099Step18 = { module: 'orders', step: 18 }
 export const task2099Step19 = { module: 'orders', step: 19 }
 // #2099 Разработка фронтенда для отображения журнала и фильтров
 export const task2099Step20 = { module: 'orders', step: 20 }
+// #2099 Разработка фронтенда для отображения журнала и фильтров
+export const task2099Step21 = { module: 'orders', step: 21 }

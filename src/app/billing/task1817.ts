@@ -8,3 +8,5 @@ export const task1817Step3 = { module: 'billing', step: 3 }
 export const task1817Step4 = { module: 'billing', step: 4 }
 // #1817 Не отображается история расчётов в карточке заказа
 export const task1817Step5 = { module: 'billing', step: 5 }
+// #1817 Не отображается история расчётов в карточке заказа
+export const task1817Step6 = { module: 'billing', step: 6 }

@@ -6,3 +6,5 @@ export const task2253Step2 = { module: 'orders', step: 2 }
 export const task2253Step3 = { module: 'orders', step: 3 }
 // #2253 Настройка шаблона Excel и хранение файлов
 export const task2253Step4 = { module: 'orders', step: 4 }
+// #2253 Настройка шаблона Excel и хранение файлов
+export const task2253Step5 = { module: 'orders', step: 5 }

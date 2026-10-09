@@ -8,3 +8,5 @@ export const task2251Step3 = { module: 'orders', step: 3 }
 export const task2251Step4 = { module: 'orders', step: 4 }
 // #2251 Разработка интерфейса загрузки и предпросмотра импорта
 export const task2251Step5 = { module: 'orders', step: 5 }
+// #2251 Разработка интерфейса загрузки и предпросмотра импорта
+export const task2251Step6 = { module: 'orders', step: 6 }

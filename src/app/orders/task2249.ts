@@ -14,3 +14,5 @@ export const task2249Step6 = { module: 'orders', step: 6 }
 export const task2249Step7 = { module: 'orders', step: 7 }
 // #2249 Разработка API для загрузки и валидации Excel-файла
 export const task2249Step8 = { module: 'orders', step: 8 }
+// #2249 Разработка API для загрузки и валидации Excel-файла
+export const task2249Step9 = { module: 'orders', step: 9 }

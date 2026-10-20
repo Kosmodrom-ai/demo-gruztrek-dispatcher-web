@@ -8,3 +8,5 @@ export const task2376Step3 = { module: 'monitoring', step: 3 }
 export const task2376Step4 = { module: 'monitoring', step: 4 }
 // #2376 Frontend: интерфейс управления геозонами складов
 export const task2376Step5 = { module: 'monitoring', step: 5 }
+// #2376 Frontend: интерфейс управления геозонами складов
+export const task2376Step6 = { module: 'monitoring', step: 6 }

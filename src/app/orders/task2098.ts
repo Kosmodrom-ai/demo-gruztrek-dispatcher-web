@@ -12,3 +12,5 @@ export const task2098Step5 = { module: 'orders', step: 5 }
 export const task2098Step6 = { module: 'orders', step: 6 }
 // #2098 Вёрстка вкладки «История»
 export const task2098Step7 = { module: 'orders', step: 7 }
+// #2098 Вёрстка вкладки «История»
+export const task2098Step8 = { module: 'orders', step: 8 }

@@ -46,3 +46,5 @@ export const task1886Step22 = { module: 'orders', step: 22 }
 export const task1886Step23 = { module: 'orders', step: 23 }
 // #1886 Разработка фронтенда: быстрые кнопки в списке заказов
 export const task1886Step24 = { module: 'orders', step: 24 }
+// #1886 Разработка фронтенда: быстрые кнопки в списке заказов
+export const task1886Step25 = { module: 'orders', step: 25 }

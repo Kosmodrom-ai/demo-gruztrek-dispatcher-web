@@ -36,3 +36,5 @@ export const task771Step17 = { module: 'monitoring', step: 17 }
 export const task771Step18 = { module: 'monitoring', step: 18 }
 // #771 Настройка окружения и деплой для мониторинга
 export const task771Step19 = { module: 'monitoring', step: 19 }
+// #771 Настройка окружения и деплой для мониторинга
+export const task771Step20 = { module: 'monitoring', step: 20 }

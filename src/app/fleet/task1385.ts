@@ -32,3 +32,5 @@ export const task1385Step15 = { module: 'fleet', step: 15 }
 export const task1385Step16 = { module: 'fleet', step: 16 }
 // #1385 Разработка интерфейса вкладки «Документы» в карточке машины (frontend)
 export const task1385Step17 = { module: 'fleet', step: 17 }
+// #1385 Разработка интерфейса вкладки «Документы» в карточке машины (frontend)
+export const task1385Step18 = { module: 'fleet', step: 18 }

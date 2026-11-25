@@ -14,3 +14,5 @@ export const task1386Step6 = { module: 'fleet', step: 6 }
 export const task1386Step7 = { module: 'fleet', step: 7 }
 // #1386 Разработка интерфейса раздела «Контроль документов» (frontend)
 export const task1386Step8 = { module: 'fleet', step: 8 }
+// #1386 Разработка интерфейса раздела «Контроль документов» (frontend)
+export const task1386Step9 = { module: 'fleet', step: 9 }

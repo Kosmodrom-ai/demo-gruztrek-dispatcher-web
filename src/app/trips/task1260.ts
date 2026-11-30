@@ -10,3 +10,5 @@ export const task1260Step4 = { module: 'trips', step: 4 }
 export const task1260Step5 = { module: 'trips', step: 5 }
 // #1260 Разработка фронтенда: календарная сетка и отображение рейсов
 export const task1260Step6 = { module: 'trips', step: 6 }
+// #1260 Разработка фронтенда: календарная сетка и отображение рейсов
+export const task1260Step7 = { module: 'trips', step: 7 }

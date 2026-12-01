@@ -1,0 +1,2 @@
+// #2632 Настроить окружение и деплой интеграции
+export const task2632Step1 = { module: 'orders', step: 1 }

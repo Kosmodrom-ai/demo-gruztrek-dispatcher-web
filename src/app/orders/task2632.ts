@@ -12,3 +12,5 @@ export const task2632Step5 = { module: 'orders', step: 5 }
 export const task2632Step6 = { module: 'orders', step: 6 }
 // #2632 Настроить окружение и деплой интеграции
 export const task2632Step7 = { module: 'orders', step: 7 }
+// #2632 Настроить окружение и деплой интеграции
+export const task2632Step8 = { module: 'orders', step: 8 }

@@ -2,3 +2,5 @@
 export const task2761Step1 = { module: 'billing', step: 1 }
 // #2761 Реализовать frontend для актов
 export const task2761Step2 = { module: 'billing', step: 2 }
+// #2761 Реализовать frontend для актов
+export const task2761Step3 = { module: 'billing', step: 3 }

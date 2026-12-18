@@ -14,3 +14,5 @@ export const task2761Step6 = { module: 'billing', step: 6 }
 export const task2761Step7 = { module: 'billing', step: 7 }
 // #2761 Реализовать frontend для актов
 export const task2761Step8 = { module: 'billing', step: 8 }
+// #2761 Реализовать frontend для актов
+export const task2761Step9 = { module: 'billing', step: 9 }
